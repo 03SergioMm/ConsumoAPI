@@ -51,18 +51,26 @@ dependencies {
     implementation(libs.coroutines.android)
     implementation(libs.coroutines.core)
 
-    // OkHttp usando el BOM del libs.versions.toml
+
     implementation(platform(libs.http.bom))
     implementation(libs.http.okhttp)
     implementation(libs.http.logging)
 
     implementation(libs.moshi.core)
     implementation(libs.moshi.kotlin)
+    implementation(libs.moshi.codegen)
+    implementation(libs.androidx.material3)
+    ksp(libs.moshi.codegen)
 
     implementation(libs.hilt.navigation.compose)
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)
 
+
+    implementation(libs.retrofit.core)
+    implementation(libs.retrofit.moshi)
+
+    implementation(libs.lifecycle.viewmodel.compose)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
@@ -79,4 +87,4 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
- }
+}
