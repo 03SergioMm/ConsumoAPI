@@ -60,6 +60,7 @@ dependencies {
     implementation(libs.moshi.kotlin)
     implementation(libs.moshi.codegen)
     implementation(libs.androidx.material3)
+    implementation(libs.androidx.room.ktx)
     ksp(libs.moshi.codegen)
 
     implementation(libs.hilt.navigation.compose)
